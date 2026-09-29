@@ -1,5 +1,27 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-
+    <title>Hello World!</title>
 </head>
+<body>
+
+    <h1 style="color:darkred; background-color:greenyellow; text-align:center; padding:15px;"> heading</h1>
+    <link href="css/main.css" rel="stylesheet" />
+    <p1> paragraph.</p1>
+    @@include('components/_header.html')
+
+    <img src="./imgs/moon.png" alt="test5" style="width:500px;height:500px;"/>
+
+    <p id="demo"> test button</p>
+    
+    <button onclick="myFunction()">Click Me!</button>
+
+    <script>
+        function myFunction() {
+            let x = document.getElementById("demo");
+            x.style.fontSize = "25px";
+            x.style.color = "red";
+        }
+    </script>
+</body>
+</html>

@@ -1,8 +1,12 @@
 {
   "ExpandedNodes": [
     "",
-    "\\src"
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\components",
+    "\\src\\app\\js",
+    "\\src\\app\\scss"
   ],
-  "SelectedNode": "\\gulpfile.js",
+  "SelectedNode": "\\package.json",
   "PreviewInSolutionExplorer": false
 }

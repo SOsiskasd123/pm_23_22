@@ -3,6 +3,7 @@ const fileInclude = require('gulp-file-include');
 const sass = require('gulp-sass')(require('sass'));
 const cssnano = require('gulp-cssnano');
 const uglify = require('gulp-uglify');
+const imagemin = require('gulp-imagemin');
 const browserSync = require('browser-sync').create();
 
 function html() {
@@ -30,10 +31,8 @@ function scripts() {
         .pipe(browserSync.stream());
 }
 
-async function images() {
-    const imagemin = (await import('gulp-imagemin')).default;
-    return gulp.src('src/app/imgs/**/*')
-        .pipe(imagemin())
+function images() {
+    return gulp.src('src/app/imgs/**/*', {encoding: false })
         .pipe(gulp.dest('dist/imgs'))
         .pipe(browserSync.stream());
 }
@@ -44,7 +43,7 @@ function watch() {
             baseDir: 'dist'
         }
     });
-    gulp.watch('src/*.html', html);
+    gulp.watch('src/app/*.html', html);
     gulp.watch('src/app/scss/**/*.scss', styles);
     gulp.watch('src/app/js/**/*.js', scripts);
     gulp.watch('src/app/imgs/**/*', images);
