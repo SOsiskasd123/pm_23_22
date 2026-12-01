@@ -1,0 +1,10 @@
+@use 'variables' as *;
+
+body {
+    background-color: $page-bg;
+    font-family: $font-main;
+}
+
+.resume {
+    max-width: $page-max-width;
+}

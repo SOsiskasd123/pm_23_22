@@ -1,0 +1,29 @@
+@use 'variables' as *;
+@use 'mixins';
+@use 'placeholders';
+
+// Стилі тільки для основного вмісту (About, Education, Job Experience)
+section {
+    .section-title {
+        @extend %heading;
+        @include mixins.section-title;
+        font-size: 1.5rem;
+    }
+
+    .yearcol {
+        color: $accent;
+    }
+
+    .item-title {
+        @extend %heading;
+        font-size: 0.85rem;
+    }
+}
+
+.margin {
+    text-align: center;
+    font-size: 1.1rem;
+    width: $accent-line;
+}
+
+

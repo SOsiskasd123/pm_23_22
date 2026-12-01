@@ -1,27 +1,32 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <title>Hello World!</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Резюме — Kevin C. Silva</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/index.min.css" rel="stylesheet">
 </head>
 <body>
 
-    <h1 style="color:darkred; background-color:greenyellow; text-align:center; padding:15px;"> heading</h1>
-    <link href="css/main.css" rel="stylesheet" />
-    <p1> paragraph.</p1>
-    @@include('components/_header.html')
+<main class="container resume my-4 p-4 p-md-5 bg-white">
+    <div class="row g-4">
 
-    <img src="./imgs/moon.png" alt="test5" style="width:500px;height:500px;"/>
+        <div class="col-12 col-lg-8">
+            @@include('components/_header.html')
+            @@include('components/_content.html')
+        </div>
 
-    <p id="demo"> test button</p>
-    
-    <button onclick="myFunction()">Click Me!</button>
+        @@include('components/_sidebar.html')
 
-    <script>
-        function myFunction() {
-            let x = document.getElementById("demo");
-            x.style.fontSize = "25px";
-            x.style.color = "red";
-        }
-    </script>
+    </div>
+    @@include('components/_footer.html')
+</main>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

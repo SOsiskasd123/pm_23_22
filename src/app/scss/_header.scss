@@ -1,0 +1,45 @@
+@use 'variables' as *;
+
+
+header {
+    .resume-name {
+        font-weight: 800;
+        letter-spacing: 1px;
+        margin-bottom: 0;
+
+
+        span {
+            font-weight: 400;
+        }
+    }
+
+    .resume-role {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+        color: #444;
+    }
+
+    .resume-address {
+        background-color: $box-bg;
+    }
+
+    
+
+    .text-center {
+        text-align: center;
+    }
+
+    .btn {
+        border-radius: 0;
+        background-color: $box-bg;
+    }
+
+    i {
+        color: $accent;
+        font-size: 0.7rem;
+        margin-right: 0.2rem;
+    }
+}
+
+
+

@@ -1,13 +1,6 @@
-body {
-    background-color: lightcyan;
-    font-family: Arial, sans-serif;
-}
 
-h1 {
-    color: white;
-    text-align: center;
-}
-
-p {
-    font-family: verdana;
-}
+@use 'base';
+@use 'header';
+@use 'content';
+@use 'sidebar';
+@use 'footer';
